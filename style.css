@@ -1,0 +1,375 @@
+@font-face {
+  font-family: opensans;
+  src: url(./fonts/OpenSans-Regular.ttf);
+}
+
+:root {
+  --background-dark: #34495e;
+  --text-dark: #2c3e50;
+  --background-light: #ecf0f1;
+  --text-light: #ecf0f1;
+  --text-font: opensans;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background-light);
+}
+
+/* header  */
+header {
+  width: 100%;
+  padding: 0px 50px;
+  display: flex;
+  background-color: var(--background-light);
+  justify-content: space-around;
+  align-items: center;
+  height: 55px;
+  font-family: var(--text-font);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+header .logo {
+  height: 30%;
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 16px;
+  color: var(--text-dark);
+}
+
+header .logo img {
+  width: 22px;
+}
+
+header .navbar {
+  list-style: none;
+  height: 30%;
+  display: flex;
+  align-items: center;
+}
+
+header .navbar img {
+  width: 12px;
+  margin-left: 15px;
+}
+
+header .navbar {
+  margin-top: 5px;
+}
+
+header .navbar li a {
+  margin: 0px 30px;
+  font-size: 14px;
+  display: flex;
+  text-decoration: none;
+  color: var(--text-dark);
+}
+
+header .account a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 14px;
+  padding: 8px 15px;
+  margin: 0px 5px;
+}
+
+header .account a:nth-child(even) {
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  border: 1px solid black;
+  border-radius: 7px;
+  transition: 0.5s;
+}
+
+header .account a:nth-child(even):hover {
+  filter: brightness(1.2);
+}
+
+/* cover section */
+.cover {
+  width: 100%;
+}
+
+.cover .container {
+  width: 85%;
+  margin: 0 auto;
+  margin-top: 6px;
+  height: 650px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.cover .container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+  border-radius: 20px;
+}
+
+.cover .cover-content {
+  width: 90%;
+  margin: 0px 5% 50px;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  color: var(--text-light);
+  font-family: var(--text-font);
+  transition: 1s;
+}
+
+.cover-content a {
+  text-decoration: none;
+}
+
+.cover-content .text {
+  width: 760px;
+}
+
+.cover-content .text span {
+  font-size: 18px;
+  margin: 0;
+}
+.cover-content .text h1 {
+  font-size: 36px;
+  margin: 10px 0px;
+}
+.cover-content .text h1 a {
+  color: var(--text-light);
+}
+.cover-content .text p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.cover .cover-content img {
+  margin-top: 44px;
+  width: 40px;
+  filter: brightness(1.2);
+}
+/* 
+/*recent blog section */
+.recent-blog {
+  width: 100%;
+}
+
+.recent-blog .container {
+  margin: 30px 10%;
+  font-family: var(--text-font);
+  color: var(--text-dark);
+}
+
+.recent-blog .container > h3 {
+  padding-left: 10px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  font-weight: 500;
+}
+
+.card {
+  margin-top: 20px;
+  padding: 10px;
+  color: var(--text-dark);
+}
+
+.card img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.card-content h3 {
+  padding-bottom: 2px;
+}
+
+.card-content h3 a {
+  text-decoration: none;
+  color: var(--text-dark);
+}
+
+.card-content p {
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.card-owner {
+  display: flex;
+  align-items: center;
+}
+
+.card-owner img {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+
+.card-owner span {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card-owner span div {
+  display: inline-block;
+  border-radius: 50%;
+  width: 4px;
+  height: 4px;
+  background-color: var(--background-dark);
+}
+
+.recent-blog .text {
+  border: 1px solid black;
+}
+
+.loading-more {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.loading-more a {
+  font-size: 16px;
+  text-decoration: none;
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  font-family: var(--text-font);
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.5s;
+}
+
+.loading-more a:hover {
+  filter: brightness(1.2);
+}
+
+/* footer */
+footer {
+  margin: 60px 0 20px 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+footer .container {
+  width: 85%;
+  margin: 0 auto;
+  font-family: var(--text-font);
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+footer .container > h2 {
+  font-weight: 700;
+  margin: 50px 0px 10px;
+}
+
+footer .container > p {
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 0;
+}
+
+.button-container {
+  margin-top: 30px;
+}
+
+.button-container a {
+  text-decoration: none;
+  background-color: var(--background-dark);
+  color: var(--text-light);
+  border: 1px solid var(--background-light);
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 8px 15px;
+  margin: 0px 5px;
+  transition: 0.5s;
+}
+
+.button-container a:hover {
+  filter: brightness(1.2);
+}
+
+.footer-list {
+  width: 100%;
+  margin-top: 50px;
+  display: flex;
+}
+
+.footer-list .list {
+  margin: 0 4%;
+}
+
+.footer-list .list ul {
+  list-style: none;
+  font-size: 14px;
+}
+
+.footer-list .list ul li {
+  margin: 14px 0;
+}
+
+.footer-list .list ul li a {
+  text-decoration: none;
+  color: var(--text-light);
+}
+
+.list ul li span {
+  border: 1px solid var(--text-light);
+  font-size: 12px;
+  margin-left: 1px;
+  padding: 2px 6px;
+  border-radius: 16px;
+}
+
+.copyright {
+  width: 100%;
+  margin: 25px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 55px;
+  font-family: var(--text-font);
+  padding: 0 5%;
+}
+
+.copyright .logo {
+  height: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 18px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.copyright .logo img {
+  width: 24px;
+  filter: invert(1);
+}
+
+.copyright .text {
+  font-size: 14px;
+}
